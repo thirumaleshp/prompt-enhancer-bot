@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: prompt-enhancer-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: HUGGINGFACE_TOKEN
+        sync: false
+      - key: PORT
+        value: 8000
+      - key: HOST
+        value: 0.0.0.0
+    healthCheckPath: /api/health
+    autoDeploy: true
+

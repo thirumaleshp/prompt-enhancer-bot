@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Enhancer Bot - AI-Powered Prompt Enhancement</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Chat Messages -->
+            <div id="chatMessages" class="chat-messages">
+                <div class="assistant system-tip">
+                    Hi! I'm your AI prompt enhancer. Just type any prompt below and I'll enhance it with AI-powered improvements, then show you a clean JSON format you can copy or download.
+                </div>
+            </div>
+            
+            <!-- Input Area -->
+            <div class="chat-composer">
+                <div class="input-container">
+                    <textarea 
+                        id="chatInput" 
+                        rows="1" 
+                        placeholder="Ask anything"
+                        maxlength="1000"
+                    ></textarea>
+                    
+                    <button id="chatSendBtn" class="send-btn" title="Send">
+                        <span class="material-icons">arrow_upward</span>
+                    </button>
+                </div>
+            </div>
+            
+
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
