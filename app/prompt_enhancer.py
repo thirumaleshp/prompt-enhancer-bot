@@ -19,9 +19,7 @@ class PromptEnhancer:
     """Main class for prompt enhancement using Hugging Face API"""
     
     def __init__(self):
-        self.hf_token = os.getenv("HUGGINGFACE_TOKEN")
-        if not self.hf_token:
-            raise ValueError("HUGGINGFACE_TOKEN environment variable must be set for API access.")
+        self.hf_token = os.getenv("HUGGINGFACE_TOKEN", "HUGGINGFACE_TOKEN")
         self.api_url = "https://api-inference.huggingface.co/models/"
         
         # Free models available on Hugging Face
