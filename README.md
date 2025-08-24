@@ -1,10 +1,6 @@
 
 # 🚀 Prompt Enhancer Bot
 
-
-> **Recommended Deployment: [Render](https://render.com)**
-> This project is optimized for Render cloud deployment. See instructions below.
-
 An intelligent AI-powered bot that enhances user prompts using Hugging Face models and returns them in structured JSON format. Features multiple enhancement styles, target models, and a modern dark-themed UI.
 
 ## ✨ Features
